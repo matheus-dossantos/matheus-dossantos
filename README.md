@@ -1,10 +1,10 @@
 <div align="center">
 
-# Matheus Santos
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:3b82f6&height=180&section=header&text=Matheus%20Santos&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Desenvolvedor%20J%C3%BAnior%20%C2%B7%20PHP%20%C2%B7%20Laravel&descAlignY=55" width="100%" />
 
-**Desenvolvedor Júnior · PHP · Laravel · ERP & Fiscal (NF-e)**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=600&lines=Desenvolvedor+J%C3%BAnior+PHP+%2F+Laravel;NF-e%2C+CFOP%2C+ICMS+e+Reforma+Tribut%C3%A1ria;Bug+corrigido+%3D+teste+escrito;Do+suporte+ao+c%C3%B3digo" alt="Typing SVG" />
 
-*"Qualidade não é um ato, é um hábito — e código bem testado é código que respeita o próximo."*
+> *"Primeiro faça funcionar, depois faça certo, depois faça rápido."* — Kent Beck
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-dos-santos-52556a347/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/matheus-dossantos)
@@ -15,6 +15,8 @@
 
 ## 👋 Sobre mim
 
+<img align="right" width="300" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Programando" />
+
 Sou estudante de **Engenharia de Software** e trabalho na [Diprotec](https://www.diprotec.com.br) com sistemas **ERP** usados no dia a dia de indústrias, distribuidoras e lojas.
 
 Comecei em **Suporte Técnico e QA** — entendendo como o sistema falha na mão do cliente — e hoje, como **desenvolvedor júnior**, levo essa visão para o código: desenvolvo funcionalidades, corrijo regras fiscais e escrevo os testes que garantem que o problema não volta.
@@ -23,6 +25,8 @@ Comecei em **Suporte Técnico e QA** — entendendo como o sistema falha na mão
 - 🧾 Foco em **regras fiscais brasileiras**: NF-e, CFOP, ICMS/ST, IPI e **Reforma Tributária (IBS/CBS)**
 - 🧪 Background de **QA**: todo bug corrigido vira teste automatizado
 - 📈 **650+ commits em 2026** entre o ERP novo (Laravel) e o legado (PHP)
+
+<br clear="right" />
 
 ---
 
@@ -102,20 +106,4 @@ Comecei em **Suporte Técnico e QA** — entendendo como o sistema falha na mão
 
 </div>
 
----
-
-## 🎯 Próximos passos
-
-- 🔹 Aprofundar em **arquitetura de software** e design orientado a domínio
-- 🔹 Evoluir em **testes automatizados** e CI/CD
-- 🔹 Publicar mais **projetos pessoais** aqui no GitHub
-
----
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/Vamos%20nos%20conectar%20no%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-dos-santos-52556a347/)
-
-*Construindo carreira com consistência, qualidade e propósito.* 🚀
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:0f172a&height=120&section=footer" width="100%" />
