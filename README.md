@@ -2,7 +2,7 @@
 
 # Matheus Santos
 
-**Desenvolvedor PHP · Laravel · ERP & Fiscal (NF-e)**
+**Desenvolvedor Júnior · PHP · Laravel · ERP & Fiscal (NF-e)**
 
 *"Qualidade não é um ato, é um hábito — e código bem testado é código que respeita o próximo."*
 
@@ -17,9 +17,9 @@
 
 Sou estudante de **Engenharia de Software** e trabalho na [Diprotec](https://www.diprotec.com.br) com sistemas **ERP** usados no dia a dia de indústrias, distribuidoras e lojas.
 
-Comecei em **Suporte Técnico e QA** — entendendo como o sistema falha na mão do cliente — e hoje levo essa visão para o código: desenvolvo funcionalidades, corrijo regras fiscais e escrevo os testes que garantem que o problema não volta.
+Comecei em **Suporte Técnico e QA** — entendendo como o sistema falha na mão do cliente — e hoje, como **desenvolvedor júnior**, levo essa visão para o código: desenvolvo funcionalidades, corrijo regras fiscais e escrevo os testes que garantem que o problema não volta.
 
-- 🏢 Desenvolvimento e sustentação de ERP na **Diprotec**
+- 🏢 **Desenvolvedor Júnior** na **Diprotec**, em ERP
 - 🧾 Foco em **regras fiscais brasileiras**: NF-e, CFOP, ICMS/ST, IPI e **Reforma Tributária (IBS/CBS)**
 - 🧪 Background de **QA**: todo bug corrigido vira teste automatizado
 - 📈 **650+ commits em 2026** entre o ERP novo (Laravel) e o legado (PHP)
@@ -47,30 +47,40 @@ Comecei em **Suporte Técnico e QA** — entendendo como o sistema falha na mão
 
 ---
 
-## 🏗️ O que eu construí
+## 💼 Experiência — Desenvolvedor Júnior
 
-### ERP novo — Laravel 13 · Filament 5 · Livewire 4 · Pest
+### Desenvolvimento
+- Funcionalidades completas em **PHP 8.4 / Laravel 13**, do banco à tela: migrations, models, enums, services, telas e testes
+- Painéis administrativos com **Filament 5** e **Livewire 4**
+- **Testes automatizados com Pest** e CI sempre verde
+- Manutenção e evolução de um **ERP legado em PHP** usado por várias empresas
+- Refatoração de código legado para serviços reutilizáveis
+- **Integrações via webhook** e **rotinas agendadas (cron)**
+- Geração de **PDFs** de orçamentos, propostas, pedidos e ordens de compra
+- Documentação técnica das funcionalidades
 
-- **Natureza de Operação e CFOP** — modelagem completa (migrations, enums, seeders), CFOP de venda resolvido pela natureza do pedido, validação de CFOP/finalidade/tributação ao salvar e vínculo em massa entre empresas
-- **Reforma Tributária** — tabela oficial de **cClassTrib** (IT 2025.002) e tipos de alíquota **IBS/CBS**
-- **Cálculo fiscal** — ICMS CST 30, IPI na base do ICMS para consumidor final e na base da ST, CFOP 6108 para não contribuinte interestadual, juros de parcelamento como outras despesas
-- **NF-e** — cancelamento centralizado, limites de retentativa, contingência **EPEC** confirmada via webhook e emissão automática após a separação no coletor
-- **Liberação de preço e estoque** — bloqueio abaixo da tabela, liberação com PIN e justificativa, histórico, notificações por e-mail e liberação de estoque negativo
-- **Orçamentos e pedidos** — versionamento, duplicação, telas em wizard, validade da proposta, carteira por vendedor, frete oculto rateado na margem, peso e cubagem
-- **Expedição e coletor** — leitura unificada entre recebimento e expedição, separação com conferência e KPIs por status
-- **Layouts de PDF configuráveis** por empresa e tipo de documento, com envio por e-mail e WhatsApp
-- **Rascunho automático de formulários** unificado entre orçamento, pedido e ordem de compra
+### Fiscal e regras de negócio
+- Regras de **NF-e**: CFOP, ICMS, ST, IPI, CST e regime tributário
+- Adequação à **Reforma Tributária** (IBS/CBS, cClassTrib, novo DANFE)
+- **Contingência e cancelamento** de NF-e junto à SEFAZ
+- Processos de **vendas, crédito, estoque, produção, compras e financeiro**
 
-### ERP legado — PHP multiempresa
+### Banco de dados
+- Consultas e correções de dados em **SQL** (PostgreSQL e MySQL)
+- Restauração de bancos em ambiente local para reproduzir problemas e testar
+- Análise de dados para achar a causa de divergências de custo, estoque e crédito
 
-Sustentação e evolução de um ERP usado por várias empresas de segmentos diferentes:
+### QA e suporte
+- **Testes funcionais em tela** antes de cada entrega
+- Reprodução e diagnóstico de bugs reportados em chamados
+- Atendimento a clientes de indústria, distribuição, varejo e serviços
+- Levantamento de requisitos com clientes e gestão
 
-- **DANFE** no layout da Reforma Tributária e correções de CST/regime em devoluções
-- **WMS** — endereçamento de prateleiras, balanço por localização e etiquetas de endereço na produção
-- **Produção** — custo de fórmulas e insumos intermediários, validade de lote e kanban de pedidos
-- **Integrações** — webhook de rastreamento com mapa ao vivo das visitas técnicas e importação de XML de entrada com conversão de embalagem
-- **Relatórios e PDFs** — orçamentos, propostas comerciais, ordens de compra, limites de crédito e solicitações de compra
-- **Financeiro** — fila de boletos por e-mail (cron), estorno de baixas com crédito e vencimento de OC pela data de entrega
+### Ferramentas e processo
+- **Git** com branches por feature, pull requests e merges
+- **Docker** (Laravel Sail) no ambiente de desenvolvimento
+- Automação de testes em navegador (Chrome headless)
+- Linux e terminal no dia a dia
 
 ---
 
