@@ -100,7 +100,7 @@ Comecei em **Suporte Técnico e QA** — entendendo como o sistema falha na mão
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=matheus-dossantos&theme=tokyonight&hide_border=true&locale=pt_BR)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=matheus-dossantos&theme=tokyonight&hide_border=true&locale=pt_BR&exclude_days=Sun,Sat)](https://git.io/streak-stats)
 
 <sub>A maior parte dos meus commits fica em repositórios privados da empresa.</sub>
 
