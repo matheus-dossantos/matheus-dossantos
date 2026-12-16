@@ -102,6 +102,9 @@ Comecei em **Suporte Técnico e QA** — entendendo como o sistema falha na mão
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=matheus-dossantos&theme=tokyonight&hide_border=true&locale=pt_BR&exclude_days=Sun,Sat)](https://git.io/streak-stats)
 
+<img height="170em" src="https://github-readme-stats-salesp07.vercel.app/api?username=matheus-dossantos&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&locale=pt-br"/>
+<img height="170em" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=matheus-dossantos&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br"/>
+
 <sub>A maior parte dos meus commits fica em repositórios privados da empresa.</sub>
 
 </div>
